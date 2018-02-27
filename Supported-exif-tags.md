@@ -1,3 +1,5 @@
+
+Currently, only a limited number of exif tags is supported. This is due to a limitation in the php exif library which can read only a small number of standard exif tags.
 Following exif tags are supported:
 
 - Date and time the image was taken, also translated to the user's timezone and preferred date/time-Format
