@@ -1,5 +1,6 @@
 Welcome to the viewexif wiki!
 I try to provide some useful information about this extension for phpBB
 
-[[Requirements|Requirements]]
-[[Installation|Installation]]
+- [[Requirements|Requirements]]
+
+- [[Installation|Installation]]
