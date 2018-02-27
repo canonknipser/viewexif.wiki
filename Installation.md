@@ -4,3 +4,5 @@ to install viewexif, please:
   - the official [phpBB extension database](https://www.phpbb.com/customise/db/extension/view_exif_data/) (this is the recommended source)
   - my [personal support page](http://canonknipser.com/viewtopic.php?f=14&t=1)
 
+- unzip the file on your local computer
+- upload the unzipped folder *canonknipser* to your phppBB-installation, the destination folder is *ext*, so the directory structure should be *ext/canonknipser/viewexif*
