@@ -13,3 +13,6 @@ To install viewexif, please:
 - Confirm
 - wait for the message *The extension was enabled successsful*
 - ready, enyoy
+
+
+[[<- Requirements|Requirements]]
