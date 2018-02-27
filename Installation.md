@@ -15,4 +15,4 @@ To install viewexif, please:
 - ready, enyoy
 
 
-[[<- Requirements|Requirements]]
+[[<- Requirements|Requirements]] &bull [[Settings ->|Settings]]
